@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Best Study Notes PDF Unlock</title>
+
+<style>
+
+body{
+    margin:0;
+    padding:20px;
+    background:#f5f5f5;
+    font-family:Arial,sans-serif;
+}
+
+.container{
+    max-width:850px;
+    margin:auto;
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(0,0,0,0.1);
+}
+
+h1{
+    text-align:center;
+    color:#222;
+}
+
+.step{
+    margin-top:20px;
+    padding:20px;
+    border-radius:10px;
+    border:1px solid #ddd;
+}
+
+.locked{
+    opacity:0.5;
+    pointer-events:none;
+}
+
+button{
+    padding:12px 20px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.subscribe{
+    background:#ff0000;
+    color:white;
+}
+
+.like{
+    background:#1877f2;
+    color:white;
+}
+
+.comment{
+    background:#28a745;
+    color:white;
+}
+
+.telegram{
+    background:#0088cc;
+    color:white;
+}
+
+.pdf-btn{
+    display:inline-block;
+    background:#ff9800;
+    color:white;
+    text-decoration:none;
+    padding:12px 20px;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.done{
+    color:green;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+.info-text{
+    font-size:15px;
+    font-weight:bold;
+    color:#333;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎁 Best Study Notes PDF Unlock</h1>
+
+<!-- STEP 1 -->
+
+<div class="step" id="step1">
+
+<h2>▶️ Step 1 : Subscribe Channel</h2>
+
+<button class="subscribe" onclick="subscribeNow()">
+Subscribe Now
+</button>
+
+<p class="info-text">
+Subscribe Now पर क्लिक करें, चैनल Subscribe करें और फिर इस लिंक पर वापस आएँ।
+</p>
+
+<div id="subDone"></div>
+
+</div>
+
+<!-- STEP 2 -->
+
+<div class="step locked" id="step2">
+
+<h2>👍 Step 2 : Like Video</h2>
+
+<button class="like" onclick="likeVideo()">
+Like Video
+</button>
+
+<p class="info-text">
+Like Video पर क्लिक करें, वीडियो Like करें और फिर इस लिंक पर वापस आएँ।
+</p>
+
+<div id="likeDone"></div>
+
+</div>
+<!-- STEP 3 -->
+
+<div class="step locked" id="step3">
+
+<h2>💬 Step 3 : Comment Video</h2>
+
+<button class="comment" onclick="commentVideo()">
+Comment Video
+</button>
+
+<p class="info-text">
+Comment Video पर क्लिक करें, वीडियो पर Comment करें और फिर इस लिंक पर वापस आएँ।
+</p>
+
+<div id="commentDone"></div>
+
+</div>
+
+<!-- STEP 4 -->
+
+<div class="step locked" id="step4">
+
+<h2>❓ Step 4 : Telegram Check</h2>
+
+<p class="info-text">
+क्या आपके मोबाइल में Telegram इंस्टॉल है? यदि हाँ, तो "Yes" पर क्लिक करें, Telegram चैनल/ग्रुप जॉइन करें और फिर इस लिंक पर वापस आएँ। यदि नहीं, तो "No" पर क्लिक करें और अगले स्टेप पर जाएँ।
+</p>
+
+<div style="display:flex;gap:10px;flex-wrap:wrap;">
+
+<button
+class="telegram"
+onclick="telegramYes()">
+✅ Yes
+</button>
+
+<button
+style="background:#ff9800;color:white;"
+onclick="telegramNo()">
+❌ No
+</button>
+
+</div>
+
+<div id="telegramDone"></div>
+
+</div>
+
+<!-- STEP 5 -->
+
+<div class="step locked" id="step5">
+
+<h2>🎁 Step 5 : PDF Download</h2>
+
+<a
+class="pdf-btn"
+href="https://drive.google.com/file/d/1oJnXb5BL1AaqYZ5ss04pCLieRr_mHli4/view?usp=sharing"
+target="_blank"
+onclick="resetProgress()">
+📕 Download PDF
+</a>
+
+<p class="info-text">
+✨📚 यदि यह PDF आपके लिए उपयोगी रही हो, तो Best Study Notes को अपना प्यार और Support देते रहें। ❤️ आपका सहयोग हमें और भी बेहतर Notes, PDFs एवं Study Material बनाने की प्रेरणा और ताकत देता है। 🙏🎓</p>
+
+</div>
+
+</div>
+<script>
+
+function subscribeNow(){
+
+    localStorage.setItem("subscribed","yes");
+
+    window.open(
+    "https://youtu.be/c1gxYxe5018?si=fQHA_ND3Me3Neahq",
+    "_blank"
+    );
+
+    unlockSteps();
+}
+
+function likeVideo(){
+
+    localStorage.setItem("liked","yes");
+
+    window.open(
+    "https://youtu.be/c1gxYxe5018?si=fQHA_ND3Me3Neahq",
+    "_blank"
+    );
+
+    unlockSteps();
+}
+
+function commentVideo(){
+
+    localStorage.setItem("commented","yes");
+
+    window.open(
+    "https://youtu.be/c1gxYxe5018?si=fQHA_ND3Me3Neahq",
+    "_blank"
+    );
+
+    unlockSteps();
+}
+
+function telegramYes(){
+
+    window.open(
+    "https://t.me/BestStudyNotesPro",
+    "_blank"
+    );
+
+    localStorage.setItem("telegram","yes");
+
+    document.getElementById("telegramDone").innerHTML =
+    '<div class="done">✅ Telegram Opened</div>';
+
+    unlockSteps();
+}
+
+function telegramNo(){
+
+    localStorage.setItem("telegram","yes");
+
+    document.getElementById("telegramDone").innerHTML =
+    '<div class="done">✅ Continue To PDF Step</div>';
+
+    unlockSteps();
+}
+
+function unlockSteps(){
+
+    if(localStorage.getItem("subscribed")){
+
+        document.getElementById("step2")
+        .classList.remove("locked");
+
+        document.getElementById("subDone").innerHTML =
+        '<div class="done">✅ Subscribe Completed</div>';
+    }
+
+    if(localStorage.getItem("liked")){
+
+        document.getElementById("step3")
+        .classList.remove("locked");
+
+        document.getElementById("likeDone").innerHTML =
+        '<div class="done">✅ Like Completed</div>';
+    }
+
+    if(localStorage.getItem("commented")){
+
+        document.getElementById("step4")
+        .classList.remove("locked");
+
+        document.getElementById("commentDone").innerHTML =
+        '<div class="done">✅ Comment Completed</div>';
+    }
+
+    if(localStorage.getItem("telegram")){
+
+        document.getElementById("step5")
+        .classList.remove("locked");
+
+        document.getElementById("telegramDone").innerHTML =
+        '<div class="done">✅ Telegram Completed</div>';
+    }
+}
+
+/* PDF Open hone ke baad progress reset */
+
+function resetProgress(){
+
+    setTimeout(() => {
+
+        localStorage.removeItem("subscribed");
+        localStorage.removeItem("liked");
+        localStorage.removeItem("commented");
+        localStorage.removeItem("telegram");
+
+    }, 2000);
+
+}
+
+window.onload = unlockSteps;
+
+</script>
+
+</body>
+</html>
